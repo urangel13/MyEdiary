@@ -1,0 +1,155 @@
+ <!DOCTYPE html>
+<html>
+<head>
+
+<style>
+body {
+  background-color: #0f0f23;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  color: #c084fc;
+}
+
+h2 {
+  color: #a78bfa;
+}
+
+button {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.music-box {
+  text-align: left;
+  width: 300px;
+  margin-left: 50px;
+}
+
+</style>
+
+<title>The Void</title>
+</head>
+
+<body>
+
+<div class="intro">
+
+<h1>Welcome to The Void 🌌</h1>
+
+<p>
+You weren't supposed to find anything useful,
+</p>
+
+<p>
+Yet here you are.
+</p>
+
+<h2>Mind if i tell you smth??</h2>
+
+<p>
+Hi, visitor.
+<br><br>
+
+You probably don't know my birthday.
+That's okay. Most people don't.
+<br><br>
+
+I'm just a curious girl who spends an unreasonable amount of time creating things, collecting random thoughts, and getting distracted by new ideas.
+<br><br>
+
+This website wasn't built for any important reason.
+I was bored, and the internet seemed too empty without another strange little corner in it.
+<br><br>
+
+If you're looking for a purpose, I can't help you.
+If you're looking for sunsets, sketches, and occasional chaos, you're in the right place.
+</p>
+
+<h2>Currently obsessed with:</h2>
+<ul>
+<li>Slowburn romances</li>
+<li>Making websites instead of studying</li>
+<li>Whatever song I'm replaying 40 times today</li>
+</ul>
+
+<h2>The void says:</h2>
+<p id="quote"></p>
+<button onclick="alert('The Void says hi.')">
+DO NOT PRESS
+</button>
+
+
+<h2>a few clicks i love</h2>
+<div class="gallery">
+  <img src="sunset.jpg">
+  <img src="aeroplane.jpg">
+
+  <img src="upload void 1.jpg">
+  <img src="upload void 2.jpg">
+  <img src="upload void 3.jpg">
+  <img src="upload void 4.jpg">
+  <img src="upload void 5.jpg">
+  <img src="upload void 6.jpg">
+  <img src="upload void 7.jpg">
+  <img src="upload void 8.jpg">
+  <img src="upload void 9.jpg">
+  <img src="upload void 10.jpg">
+</div>
+
+<div class="music-box">
+
+<h2>🎵 currently on repeat</h2>
+  <p>• Sunflower — itspv</p>
+  <p>• Saudebazi</p>
+  <p>• Bure Din — TBSM</p>
+</div>
+
+<script>
+const quotes = [
+  "The Void noticed you.",
+  "You should be studying.",
+  "Welcome back, wanderer.",
+  "This website was built out of boredom.",
+  "There is definitely no secret here."
+];
+
+document.getElementById("quote").innerText =
+quotes[Math.floor(Math.random() * quotes.length)];
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+
+
+<!DOCTYPE html>
+<html>
+<style>
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px);
+  background-size: 50px 50px, 100px 100px;
+  background-position: 0 0, 25px 25px;
+  z-index: -1;
+  filter: drop-shadow(0 0 3px white);
+  animation: twinkle 4s infinite ease-in-out;
+}
+
+button {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(109, 40, 217, 0.4);
+}
+
+nav {
+  position: absolute;
+  top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff66cc;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.1; }
+  50% { opacity: 1; }
+  100% { opacity: 0.1; }
+}
+
+</style>
+<head>
+<title>just cuz i was boared.</title>
+<style>
+
+p {
+    margin: 15px 0;
+}
+
+blockquote {
+    margin: 25px 0;
+    color: #d8b4fe;
+    font-style: italic;
+}
+body {
+  background: linear-gradient(
+    to bottom,
+    #0f0a19,
+    #1d1038
+  );
+  color: white;
+    display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+
+  color: #ff66cc;
+  text-shadow:
+    0 0 5px #ff66cc,
+    0 0 10px #ff66cc,
+    0 0 20px #ff66cc;
+
+}
+
+h2 {
+    color: #ffb3e6;
+}
+
+p {
+   margin: 15px 0;
+}
+blockquote{
+     margin: 25px 0;
+     color: #d8b4fe;
+     font-style: italic;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 600px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    animation: float 6s ease-in-out infinite;
+}
+    
+
+button {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px)scale(1.05); 
+  box-shadow: 0 8px 20px rgba(109, 40, 217, 0.4);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+@keyframes fadeIn {
+  {
+    opacity: 1;
+  }
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<nav>
+  <a href="index.html">Home</a>
+</nav>
+  <div class="card">
+    <h1>Hii bitchess.</h1>
+    <p>this exist cuz i was boared!;P</p>
+    <h2>IN TODAYS EPISODE OF : PADHAI KE ALWA SAB KUCH!!!</h2>
+    <p>While exams quitely approach at alarming speed .</p>
+    <p>I have decided to build an entire website.</p>
+    <p>Priorities set hai?!</p> 
+    <p>try my birthday maybe?! </p>
+
+<input
+id="codeInput"
+type="password"
+placeholder="enter a date">
+
+<button onclick="checkCode()">
+Unlock
+</button>
+
+<p id="result"></p>
+
+<blockquote id="quote">
+Loading quote...
+</blockquote>
+   
+   <button onclick="showMessage()">
+Don't Click Me
+</button>
+
+<p id="secret"></p>
+  <p id="counter">
+  Button clicks: 0
+  </p>
+
+<div id="hiddenSection"
+
+ style="display:none;">
+    <h2>Congrats, you can't follow instructions.</h2>
+    <p>Since you're here:</p>
+    <ul>
+        <li>I made this website because I was bored.</li>
+        <li>I'm learning as I go.</li>
+        <li>You're officially part of the chaos.</li>
+    </ul>
+<a href="void.html">
+<button>Enter The Void</button>
+</a>
+</div>
+</div>
+
+<script>
+let quotes = [
+
+"A path never taken, for I knew it wouldn't lead me home.",
+
+"big fan of slowburn freindship which turns into lovers on a random friday night.",
+
+"i can do everything apart from actually studying.",
+
+"professional procrastinator.",
+
+"curiosity killed the cat. satisfaction brought it back."
+
+];
+
+let clicks = 0;
+function checkCode() {
+
+let code =
+document.getElementById("codeInput").value;
+
+if(code === "130909") {
+
+window.location.href =
+"friendzone.html";
+
+}
+else {
+
+document.getElementById("result").innerHTML =
+"Nice try bro 😭";
+
+}
+
+}
+
+function showMessage() {
+clicks++;
+document.getElementById("counter").innerHTML =
+"Button clicks: " + clicks;
+
+document.getElementById("secret").innerHTML =
+"I literally told you not to click it 😭";
+
+document.getElementById("hiddenSection").style.display =
+"block";
+
+}
+
+let randomQuote =
+quotes[Math.floor(Math.random() * quotes.length)];
+
+document.getElementById("quote").innerHTML =
+randomQuote;
+
+</script>
+</body>
+</html>
